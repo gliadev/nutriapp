@@ -1,11 +1,14 @@
 import React from "react";
-import Slider from "react-slick";
+import SliderModule from "react-slick";
 import img1 from "../assets/img/img1.jpg";
 import img2 from "../assets/img/img2.jpg";
 import img3 from "../assets/img/img3.png";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "../styles/SlickCarousel.css";
+
+// react-slick es CommonJS: según el bundler, el componente llega en .default
+const Slider = SliderModule.default ?? SliderModule;
 
 function SlickCarousel() {
   const settings = {
