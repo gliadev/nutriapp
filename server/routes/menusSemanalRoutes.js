@@ -104,7 +104,7 @@ router.delete(
   authorizeRole([roles.ADMIN, roles.NUTRICIONISTA]),
   async (req, res) => {
     try {
-      const deletedMenuSemanal = await MenuSemanal.findByIdAndRemove(
+      const deletedMenuSemanal = await MenuSemanal.findByIdAndDelete(
         req.params.id
       );
       res.json({

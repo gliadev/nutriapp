@@ -104,7 +104,7 @@ router.delete(
   authorizeRole([roles.ADMIN, roles.NUTRICIONISTA]),
   async (req, res) => {
     try {
-      const deletedReceta = await Receta.findByIdAndRemove(req.params.id);
+      const deletedReceta = await Receta.findByIdAndDelete(req.params.id);
       res.json({
         message: "Receta eliminada con éxito",
         deletedReceta,
