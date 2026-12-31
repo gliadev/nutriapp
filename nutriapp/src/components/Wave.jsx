@@ -1,5 +1,5 @@
 import React from "react";
-require("../styles/Wave.css");
+import "../styles/Wave.css";
 
 function Wave() {
   return (
