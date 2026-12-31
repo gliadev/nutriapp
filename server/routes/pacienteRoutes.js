@@ -77,7 +77,7 @@ router.delete(
       if (paciente == null || paciente.role !== "paciente") {
         return res.status(404).json({ message: "Paciente no encontrado" });
       }
-      await paciente.remove();
+      await paciente.deleteOne();
       res.json({ message: "Paciente eliminado con éxito" });
     } catch (err) {
       res.status(500).json({ message: err.message });
